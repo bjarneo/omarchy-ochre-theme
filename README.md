@@ -2,6 +2,8 @@
 
 A dark, autumn-toned theme for [Omarchy](https://github.com/basecamp/omarchy).
 
+Looking for the light variant? See [Ochre Light](https://github.com/bjarneo/omarchy-ochre-light-theme).
+
 ![Preview](preview.png)
 
 ## Installation
