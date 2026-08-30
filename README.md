@@ -1,17 +1,13 @@
 # Ochre
 
-A dark, autumn-toned theme for [Omarchy](https://github.com/basecamp/omarchy).
+A dark autumn theme for [Omarchy Quattro](https://github.com/omacom/omarchy).
 
-Looking for the light variant? See [Ochre Light](https://github.com/bjarneo/omarchy-ochre-light-theme).
+![Ochre preview](preview.png)
 
-![Preview](preview.png)
+## Install
 
-## Installation
-
-```sh
-omarchy-theme-install https://github.com/bjarneo/omarchy-ochre-theme
+```bash
+omarchy theme install https://github.com/bjarneo/omarchy-ochre-theme
 ```
 
-## Author
-
-[@iamdothash](https://x.com/iamdothash)
+See [Ochre Light](https://github.com/bjarneo/omarchy-ochre-light-theme) for the light counterpart.
